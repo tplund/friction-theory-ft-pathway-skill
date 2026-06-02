@@ -1,0 +1,13 @@
+{
+  "name": "ft-pathway",
+  "displayName": "Fine-tune or Prompt? (FT-Pathway Advisor)",
+  "version": "0.1.0",
+  "description": "Advises whether to fine-tune or use in-context learning to install a reasoning behaviour in an LLM, and predicts whether a fine-tune will scale cleanly or collapse the model's general capability. Runs a section-count / template-compatibility check on your own training data. Based on Paper 4C of the friction-theory series.",
+  "author": {
+    "name": "Tomas Pødenphant Lund"
+  },
+  "homepage": "https://frictiontheory.org/installing-pathways.html",
+  "repository": "https://github.com/tplund/friction-theory-ft-pathway-skill",
+  "license": "CC-BY-4.0",
+  "keywords": ["fine-tuning", "in-context-learning", "lora", "llm", "calibration", "expertise-reversal", "premise-checking"]
+}

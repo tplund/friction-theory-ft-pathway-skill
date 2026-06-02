@@ -1,0 +1,13 @@
+{
+  "name": "friction-theory",
+  "owner": {
+    "name": "Tomas Pødenphant Lund"
+  },
+  "plugins": [
+    {
+      "name": "ft-pathway",
+      "source": ".",
+      "description": "Fine-tune or prompt? Advises FT vs in-context learning and predicts fine-tune collapse from template-compatibility."
+    }
+  ]
+}
