@@ -6,13 +6,13 @@ Evidence behind the `fine-tune-or-prompt` skill. From Paper 4C (Lund 2026, in pr
 
 Template-compatibility — not data quantity — decides whether a fine-tune scales. Same substrate (Llama-3.3-70B), same LoRA recipe (r=16, 3 epochs), same data scale, differing only in the response template taught:
 
-| examples | PCHECK (short template) MMLU | H5 (verbose 5-section) MMLU |
+| examples | PCHECK (short template) MMLU | Forward-framing (verbose 5-section) MMLU |
 |---|---|---|
 | 90 | 83% | 40% |
 | 270 | 83% | 10% |
 | 540 | 87% | **3%** |
 
-PCHECK held through a 24× dose (to 2160 examples), MMLU 83–87% throughout. H5 collapsed and got worse with more data. "More data = more damage" is a property of *incompatible templates*, not of high-dose fine-tuning.
+PCHECK held through a 24× dose (to 2160 examples), MMLU 83–87% throughout. Forward-framing collapsed and got worse with more data. "More data = more damage" is a property of *incompatible templates*, not of high-dose fine-tuning.
 
 ## The capability inverse-U (expertise reversal)
 
